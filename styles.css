@@ -19,7 +19,6 @@
 :root {
   --serif: Georgia, "Times New Roman", serif;
   --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --project-image-ratio: 4 / 3;
 }
 
 html {
@@ -475,9 +474,6 @@ p {
 h1 {
   font-family: var(--serif);
   font-weight: 400;
-}
-
-h1 {
   margin: 1.6rem 0 1.4rem;
   font-size: clamp(4.5rem, 9.5vw, 9rem);
   letter-spacing: -0.075em;
@@ -526,24 +522,13 @@ h1 em {
 }
 
 .section-heading h1,
-.section-heading h2,
-.service-page h1 {
+.section-heading h2 {
   margin: 0.6rem 0 0;
   font-family: var(--serif);
   font-size: clamp(2.6rem, 5vw, 4.5rem);
   font-weight: 400;
   letter-spacing: -0.06em;
   line-height: normal;
-}
-
-.service-page {
-  min-height: 65vh;
-  padding: 4rem 10vw;
-  border-top: 1px solid var(--line);
-}
-
-.service-page p {
-  color: var(--muted);
 }
 
 .scroll-hint {
@@ -594,14 +579,6 @@ h1 em {
   text-shadow: 0 1px 5px #000;
 }
 
-.project-type {
-  margin-bottom: 0.7rem;
-  color: var(--muted);
-  font-size: 0.62rem;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
-}
-
 .project-info h3 {
   margin-bottom: 1rem;
   font-family: var(--serif);
@@ -609,39 +586,6 @@ h1 em {
   font-weight: 400;
   letter-spacing: -0.055em;
   line-height: 1.05;
-}
-
-.project-description {
-  max-width: 19rem;
-  margin-bottom: 1.6rem;
-  color: var(--description-text);
-  font-size: 0.76rem;
-  line-height: 1.8;
-}
-
-.project-facts {
-  display: grid;
-  gap: 0.8rem;
-  width: 100%;
-  margin: 0 0 1.5rem;
-}
-
-.project-facts div {
-  display: grid;
-  grid-template-columns: max-content max-content;
-  gap: 0.5rem;
-  font-size: 0.68rem;
-  line-height: 1.5;
-}
-
-.project-facts dt {
-  color: var(--secondary-text);
-}
-
-.project-facts dd {
-  margin: 0;
-  color: var(--detail-text);
-  white-space: nowrap;
 }
 
 .project-details-link {
@@ -729,40 +673,6 @@ button.text-link {
   height: auto;
   aspect-ratio: auto 4 / 3;
   background: var(--image-background);
-}
-
-.scope-list {
-  display: grid;
-  gap: 0.45rem;
-  margin: 0;
-  padding: 0;
-  color: var(--secondary-text);
-  font-size: 0.66rem;
-  list-style: none;
-}
-
-.scope-list li::before {
-  display: inline-grid;
-  width: 1rem;
-  height: 1rem;
-  margin-right: 0.45rem;
-  border: 1px solid var(--scope-border);
-  border-radius: 50%;
-  content: "";
-  vertical-align: -0.27rem;
-}
-
-.scope-list .included {
-  color: var(--included-text);
-}
-
-.scope-list .included::before {
-  border-color: var(--included-border);
-  color: var(--included-check);
-  content: "✓";
-  font-size: 0.62rem;
-  line-height: 0.95rem;
-  text-align: center;
 }
 
 .project-image {
@@ -898,8 +808,6 @@ button.text-link {
 
   .header-contacts .contact-link {
     gap: 0.35rem;
-    min-height: 2.75rem;
-    font-size: 0.75rem;
   }
 
   .header-contacts .contact-link img {
@@ -935,13 +843,8 @@ button.text-link {
   }
 
   .section-heading h1,
-  .section-heading h2,
-  .service-page h1 {
+  .section-heading h2 {
     font-size: 3rem;
-  }
-
-  .service-page {
-    padding: 3rem 1.5rem;
   }
 
   .scroll-hint {
@@ -970,31 +873,9 @@ button.text-link {
     padding: 1.5rem 1.4rem 1.7rem;
   }
 
-  .project-type {
-    margin-bottom: 0.55rem;
-  }
-
   .project-info h3 {
     margin-bottom: 0.8rem;
     font-size: 2.3rem;
-  }
-
-  .project-description {
-    margin-bottom: 1.2rem;
-  }
-
-  .project-facts {
-    margin-bottom: 1.2rem;
-  }
-
-  .project-facts div {
-    font-size: 0.64rem;
-  }
-
-  .scope-list {
-    grid-template-columns: 1fr 1fr;
-    column-gap: 0.5rem;
-    font-size: 0.61rem;
   }
 
   .project-image {
@@ -1227,10 +1108,6 @@ button.text-link {
 .home-page .project-info h3 {
   margin-bottom: 0.5rem;
   font-size: clamp(1.5rem, 2.3vw, 2rem);
-}
-
-.home-page .project-description {
-  margin-bottom: 1rem;
 }
 
 .home-page .catalogue-status {
