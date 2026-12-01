@@ -4,6 +4,8 @@ Public website: **[ahkarchitects.in](https://ahkarchitects.in/)**.
 
 Official static portfolio website for AHK Architects (Arishella Harish Kumar), built with plain HTML, CSS, and a small JavaScript project-detail view for GitHub Pages. The organization is `ahkarchitects` and the repository is `ahkarchitects/ahkarchitects.github.io`. Project content lives in repository folders; no CMS, private credentials, or separate project HTML pages are required.
 
+Technically, this is a **static multi-page website with vanilla JavaScript**: files are served directly, without server-side application code or a build step. It is not JavaScript-free; project catalogues, galleries, the featured slideshow, and appearance controls use JavaScript. Keep shared styles in CSS; repeated page headers are intentional, not a reason to introduce templates or build tooling.
+
 ## Local development
 
 Edit project content in `<section>/<project-name>/metadata.json`, the section's manual folder list in `<section>/index.json`, and homepage featured references in `projects/index.json`. Sections are `architecture`, `interiors`, and `landscape`. Layout and typography live in `styles.css`, and theme colors in `theme.css`. No build script or package installation is required to preview or publish the site. A GitHub Actions workflow validates project submissions separately.
